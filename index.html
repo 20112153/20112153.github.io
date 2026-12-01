@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Software development lab portfolio and technical skills.">
+  <title>Software Development | Lab Portfolio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#11131a;--panel:#1b202b;--text:#f2f4f8;--muted:#a9b4c7;--accent:#8dd8b1}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}
+    main,footer{max-width:960px;margin:auto;padding:2rem}header{padding:3rem 0 2rem;border-bottom:1px solid #333a47}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+    h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.1;margin:.6rem 0 1rem}h2{font-size:1.4rem}
+    p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    article{padding:1.25rem;background:var(--panel);border:1px solid #333a47;border-radius:12px}
+    article h3{margin:0 0 .4rem}section{margin:2rem 0}a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent)}
+    .skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none}.skills li{border:1px solid #455264;border-radius:1rem;padding:.3rem .8rem}
+    footer{border-top:1px solid #333a47;color:var(--muted);font-size:.85rem}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="eyebrow">Software Development Tools</span>
+      <h1>Software development portfolio</h1>
+      <p>A showcase of course lab work, from Kotlin fundamentals to tested applications and continuous integration.</p>
+    </header>
+    <section aria-labelledby="projects">
+      <h2 id="projects">Lab projects</h2>
+      <div class="grid">
+        <article><h3>Classes and collections</h3><p>Kotlin data classes, ArrayLists, sorting, filtering and lambda expressions.</p></article>
+        <article><h3>Employee payroll</h3><p>Separation of responsibilities, employee repositories, payroll calculations and formatted payslips.</p></article>
+        <article><h3>Notes and items</h3><p>CRUD, searching, input validation, XML/JSON persistence and many-to-many relationships.</p></article>
+        <article><h3>Testing and automation</h3><p>JUnit 5, debugging, Gradle builds, JaCoCo coverage, Dokka documentation, linting and GitHub Actions.</p></article>
+      </div>
+    </section>
+    <section aria-labelledby="technologies">
+      <h2 id="technologies">Technologies</h2>
+      <ul class="skills"><li>Kotlin</li><li>Java / JVM</li><li>Gradle</li><li>JUnit 5</li><li>Git</li><li>GitHub Actions</li><li>JSON &amp; XML</li><li>HTML &amp; CSS</li></ul>
+    </section>
+    <p><a href="https://github.com/20112153">View GitHub profile</a>. Course lab repositories may require access permissions.</p>
+  </main>
+  <footer>Software development lab portfolio. No personal contact details are published.</footer>
+</body>
+</html>
